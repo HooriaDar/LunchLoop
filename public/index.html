@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#A13D3D" />
+    <link rel="icon" type="image/png" href="/LunchLoop_icon_square_alt.png" />
+    <title>LunchLoop — Office lunch, made clear.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div id="toast"></div>
+    <main id="login" class="login-page">
+      <section class="brand-panel">
+        <div class="brand">
+          <img
+            class="brand-logo brand-logo-wide"
+            src="/LunchLoop_logo_horizontal_alt.png"
+            alt="LunchLoop — Team lunch, sorted"
+          />
+        </div>
+        <div class="brand-copy">
+          <span class="eyebrow light">OFFICE LUNCH, SIMPLIFIED</span>
+          <h1>Good food.<br /><i>Clear numbers.</i></h1>
+          <p>One honest record for every lunch, every employee, every month.</p>
+        </div>
+        <div class="quote">“No more spreadsheet archaeology.”</div>
+      </section>
+      <section class="login-panel">
+        <form id="login-form" class="login-card">
+          <div class="mobile-brand brand">
+            <img
+              class="brand-logo brand-logo-wide"
+              src="/LunchLoop_logo_horizontal_alt.png"
+              alt="LunchLoop — Team lunch, sorted"
+            />
+          </div>
+          <span class="eyebrow">WELCOME BACK</span>
+          <h2>Sign in to your account</h2>
+          <p class="muted">Your lunch record is waiting.</p>
+          <label
+            >Email address<input
+              name="email"
+              type="email"
+              placeholder="you@company.com"
+              required
+          /></label>
+          <label
+            >Password<input
+              name="password"
+              type="password"
+              placeholder="Enter your password"
+              required
+          /></label>
+          <button class="primary wide" type="submit">
+            Sign in <span>→</span>
+          </button>
+          <div class="demo-box">
+            <b>Try the demo</b
+            ><button type="button" data-demo="employee">Employee</button
+            ><button type="button" data-demo="admin">Admin</button
+            ><small>Password: Lunch@123</small>
+          </div>
+        </form>
+      </section>
+    </main>
+    <main id="app" class="app hidden">
+      <aside>
+        <div class="brand">
+          <img
+            class="brand-logo brand-logo-wide"
+            src="/LunchLoop_logo_horizontal_alt.png"
+            alt="LunchLoop — Team lunch, sorted"
+          />
+        </div>
+        <nav id="nav"></nav>
+        <button class="logout" id="logout">↪ <span>Sign out</span></button>
+      </aside>
+      <section class="workspace">
+        <header>
+          <div>
+            <span class="eyebrow" id="date-label"></span>
+            <h2 id="greeting"></h2>
+          </div>
+          <div class="header-account">
+            <div class="avatar" id="avatar"></div>
+            <button
+              class="mobile-logout"
+              id="mobile-logout"
+              type="button"
+              aria-label="Sign out"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M10 5H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h5M14 8l4 4-4 4m4-4H8"
+                />
+              </svg>
+              <span>Sign out</span>
+            </button>
+          </div>
+        </header>
+        <div id="content"></div>
+      </section>
+      <nav class="bottom-nav" id="bottom-nav"></nav>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>
